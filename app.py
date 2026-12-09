@@ -1,1 +1,1 @@
-defadd(a,b): returna-b
+def add(a,b): return a=b
